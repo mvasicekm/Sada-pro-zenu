@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:17:20+00:00",
+  "generated_at": "2026-12-09T20:21:28+00:00",
   "total_budget": 8000,
   "bike": {
     "name": "Liv Devote 2 (2024)",
@@ -173,30 +173,6 @@
       }
     },
     {
-      "uid": "cyklobazar:427BrEXXP2Ey0",
-      "site": "cyklobazar",
-      "title": "Sada Shimano 105",
-      "url": "https://www.cyklobazar.cz/inzerat/427BrEXXP2Ey0/sada-shimano-105",
-      "price": 8500,
-      "category_key": "cela_sada",
-      "category_label": "Celá sada",
-      "category_max_price": 8000,
-      "first_seen": "2026-10-19T20:27:59+00:00",
-      "last_seen": "2026-11-25T03:26:31+00:00",
-      "specs": {
-        "speeds": null,
-        "front": null,
-        "brake": null,
-        "part": null,
-        "model": null,
-        "electronic": null,
-        "cog_min": null,
-        "cog_max": null,
-        "chainring_big": null,
-        "chainring_small": null
-      }
-    },
-    {
       "uid": "bazos:224747737",
       "site": "bazos",
       "title": "Sada Shimano 105",
@@ -230,7 +206,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-12-03T13:10:47+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 12,
         "front": 2,
@@ -254,7 +230,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -278,7 +254,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-11-30T18:38:04+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -326,7 +302,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-11-23T17:36:31+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -350,7 +326,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-12-04T08:55:22+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 12,
         "front": null,
@@ -374,7 +350,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-12-04T08:55:22+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 12,
         "front": 1,
@@ -398,7 +374,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-12-04T19:40:09+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -446,7 +422,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-11-21T14:23:26+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 12,
         "front": null,
@@ -454,6 +430,30 @@
         "part": null,
         "model": null,
         "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
+      "uid": "cyklobazar:QgQymDevNMzn",
+      "site": "cyklobazar",
+      "title": "Nová sada Shimano 105 R7100 2x12s Di2",
+      "url": "https://www.cyklobazar.cz/inzerat/QgQymDevNMzn/nova-sada-shimano-105-r7100-2x12s-di2",
+      "price": 20000,
+      "category_key": "cela_sada",
+      "category_label": "Celá sada",
+      "category_max_price": 8000,
+      "first_seen": "2026-12-09T20:21:28+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
+      "specs": {
+        "speeds": 12,
+        "front": 2,
+        "brake": null,
+        "part": null,
+        "model": "r7100",
+        "electronic": true,
         "cog_min": null,
         "cog_max": null,
         "chainring_big": null,
@@ -494,7 +494,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-10-23T21:56:33+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -518,7 +518,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -542,7 +542,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -566,7 +566,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-11-10T14:30:17+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -614,7 +614,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-10-22T09:56:53+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -653,6 +653,30 @@
       }
     },
     {
+      "uid": "bazos:227540798",
+      "site": "bazos",
+      "title": "Silniční kolo PROOFY GUNNY 105 – nové, velikost 56",
+      "url": "https://sport.bazos.cz/inzerat/227540798/silnicni-kolo-proofy-gunny-105-nove-velikost-56.php",
+      "price": 49990,
+      "category_key": "cela_sada",
+      "category_label": "Celá sada",
+      "category_max_price": 8000,
+      "first_seen": "2026-12-09T20:21:28+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
+      "specs": {
+        "speeds": null,
+        "front": null,
+        "brake": null,
+        "part": null,
+        "model": null,
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
       "uid": "bazos:225094000",
       "site": "bazos",
       "title": "Carbon Gravel Custom 2026, GRX810 2x11,M/L(175-185cm),8,4kg",
@@ -662,7 +686,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -686,7 +710,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -758,7 +782,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-11-17T00:02:01+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -806,7 +830,7 @@
       "category_label": "Kazeta",
       "category_max_price": 800,
       "first_seen": "2026-11-14T13:08:17+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 10,
         "front": null,
@@ -830,7 +854,7 @@
       "category_label": "Kazeta",
       "category_max_price": 800,
       "first_seen": "2026-11-05T14:19:58+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": null,
@@ -845,19 +869,19 @@
       }
     },
     {
-      "uid": "bazos:225333794",
+      "uid": "bazos:227535516",
       "site": "bazos",
-      "title": "SHIMANO 105 11S přehazovačka + kazeta 11_32z",
-      "url": "https://sport.bazos.cz/inzerat/225333794/shimano-105-sada-fc-5800.php",
-      "price": 1100,
+      "title": "Set Shimano 105 5800 2x11 - přehazovačka, přesmyk, kazeta",
+      "url": "https://sport.bazos.cz/inzerat/227535516/set-shimano-105-5800-2x11-prehazovacka-presmyk-kazeta.php",
+      "price": 1500,
       "category_key": "kazeta",
       "category_label": "Kazeta",
       "category_max_price": 800,
-      "first_seen": "2026-10-20T09:53:04+00:00",
-      "last_seen": "2026-11-25T03:26:31+00:00",
+      "first_seen": "2026-12-09T20:21:28+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
-        "front": null,
+        "front": 2,
         "brake": null,
         "part": null,
         "model": null,
@@ -1022,7 +1046,7 @@
       "category_label": "Kliky",
       "category_max_price": 2200,
       "first_seen": "2026-12-04T08:55:22+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": null,
@@ -1046,7 +1070,7 @@
       "category_label": "Kliky",
       "category_max_price": 2200,
       "first_seen": "2026-10-21T09:55:24+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": 1,
@@ -1070,7 +1094,7 @@
       "category_label": "Kliky",
       "category_max_price": 2200,
       "first_seen": "2026-10-19T20:27:59+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": null,
@@ -1094,7 +1118,7 @@
       "category_label": "Kliky",
       "category_max_price": 2200,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -1142,7 +1166,7 @@
       "category_label": "Kliky",
       "category_max_price": 2200,
       "first_seen": "2026-11-21T21:30:44+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 12,
         "front": 2,
@@ -1166,7 +1190,7 @@
       "category_label": "Kliky",
       "category_max_price": 2200,
       "first_seen": "2026-11-23T17:36:31+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": 1,
@@ -1190,7 +1214,7 @@
       "category_label": "Kliky",
       "category_max_price": 2200,
       "first_seen": "2026-10-29T20:08:12+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": 1,
@@ -1214,7 +1238,7 @@
       "category_label": "Kliky",
       "category_max_price": 2200,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 12,
         "front": 1,
@@ -1238,7 +1262,7 @@
       "category_label": "Kliky",
       "category_max_price": 2200,
       "first_seen": "2026-12-08T22:17:20+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": null,
@@ -1262,7 +1286,7 @@
       "category_label": "Kliky",
       "category_max_price": 2200,
       "first_seen": "2026-10-27T19:56:23+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": 1,
@@ -1310,7 +1334,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-11-27T16:19:43+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -1382,7 +1406,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-10-27T10:17:37+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 9,
         "front": 2,
@@ -1430,7 +1454,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-12-02T08:35:39+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -1454,7 +1478,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 12,
         "front": 1,
@@ -1478,7 +1502,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-11-25T03:26:31+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 12,
         "front": null,
@@ -1502,7 +1526,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-11-29T22:33:41+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -1526,7 +1550,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-12-06T15:23:20+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": null,
@@ -1622,7 +1646,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-11-09T15:29:34+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 12,
         "front": 1,
@@ -1646,7 +1670,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-11-16T15:06:03+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": null,
@@ -1670,7 +1694,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-11-16T15:06:03+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -1718,7 +1742,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-11-04T21:46:07+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -1742,7 +1766,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-10-26T10:51:33+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -1766,7 +1790,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -1814,7 +1838,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -1838,7 +1862,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -1862,7 +1886,7 @@
       "category_label": "Přehazovačka",
       "category_max_price": 1500,
       "first_seen": "2026-12-04T19:40:09+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -1910,7 +1934,7 @@
       "category_label": "Přehazovačka",
       "category_max_price": 1500,
       "first_seen": "2026-10-19T20:27:59+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 10,
         "front": null,
@@ -1934,7 +1958,7 @@
       "category_label": "Přehazovačka",
       "category_max_price": 1500,
       "first_seen": "2026-11-09T15:29:34+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 12,
         "front": 1,
@@ -1982,7 +2006,7 @@
       "category_label": "Přehazovačka",
       "category_max_price": 1500,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 10,
         "front": 2,
@@ -2010,30 +2034,6 @@
       "specs": {
         "speeds": null,
         "front": null,
-        "brake": null,
-        "part": null,
-        "model": null,
-        "electronic": null,
-        "cog_min": null,
-        "cog_max": null,
-        "chainring_big": null,
-        "chainring_small": null
-      }
-    },
-    {
-      "uid": "bazos:226874796",
-      "site": "bazos",
-      "title": "Specialized Tarmac SL4 Sport Carbon – Shimano 105 2×11 – vel",
-      "url": "https://sport.bazos.cz/inzerat/226874796/specialized-tarmac-sl4-sport-carbon-shimano-105-211-vel.php",
-      "price": 18900,
-      "category_key": "prehazovacka",
-      "category_label": "Přehazovačka",
-      "category_max_price": 1500,
-      "first_seen": "2026-11-24T17:08:55+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
-      "specs": {
-        "speeds": 11,
-        "front": 2,
         "brake": null,
         "part": null,
         "model": null,
@@ -2102,10 +2102,34 @@
       "category_label": "Přehazovačka",
       "category_max_price": 1500,
       "first_seen": "2026-11-19T15:25:30+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 12,
         "front": 2,
+        "brake": null,
+        "part": null,
+        "model": null,
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
+      "uid": "bazos:227546371",
+      "site": "bazos",
+      "title": "Gravel kolo MRX GRX Carbon 1x11, vel. L - NOVÉ",
+      "url": "https://sport.bazos.cz/inzerat/227546371/gravel-kolo-mrx-grx-carbon-1x11-vel-l-nove.php",
+      "price": 39990,
+      "category_key": "prehazovacka",
+      "category_label": "Přehazovačka",
+      "category_max_price": 1500,
+      "first_seen": "2026-12-09T20:21:28+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
+      "specs": {
+        "speeds": 11,
+        "front": 1,
         "brake": null,
         "part": null,
         "model": null,
@@ -2126,7 +2150,7 @@
       "category_label": "Přehazovačka",
       "category_max_price": 1500,
       "first_seen": "2026-11-30T18:38:04+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -2150,7 +2174,7 @@
       "category_label": "Přehazovačka",
       "category_max_price": 1500,
       "first_seen": "2026-10-22T09:56:53+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 12,
         "front": 2,
@@ -2222,7 +2246,7 @@
       "category_label": "Přehazovačka",
       "category_max_price": 1500,
       "first_seen": "2026-12-07T18:43:04+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 12,
         "front": null,
@@ -2270,7 +2294,7 @@
       "category_label": "Přesmykač",
       "category_max_price": 700,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-06T22:42:30+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -2333,6 +2357,30 @@
       }
     },
     {
+      "uid": "bazos:226874796",
+      "site": "bazos",
+      "title": "Specialized Tarmac SL4 Sport Carbon – Shimano 105 2×11 – vel",
+      "url": "https://sport.bazos.cz/inzerat/226874796/specialized-tarmac-sl4-sport-carbon-shimano-105-211-vel.php",
+      "price": 18900,
+      "category_key": "presmykac",
+      "category_label": "Přesmykač",
+      "category_max_price": 700,
+      "first_seen": "2026-11-24T17:08:55+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
+      "specs": {
+        "speeds": 11,
+        "front": 2,
+        "brake": null,
+        "part": null,
+        "model": null,
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
       "uid": "bazos:224495706",
       "site": "bazos",
       "title": "Cannondale Topstone 3 Carbon GRX 2x11 vel. 51 (165-175cm)",
@@ -2366,7 +2414,7 @@
       "category_label": "Přesmykač",
       "category_max_price": 700,
       "first_seen": "2026-11-23T17:36:31+00:00",
-      "last_seen": "2026-12-08T22:17:20+00:00",
+      "last_seen": "2026-12-09T20:21:28+00:00",
       "specs": {
         "speeds": null,
         "front": null,
