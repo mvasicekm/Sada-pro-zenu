@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:07:16+00:00",
+  "generated_at": "2026-12-11T23:00:50+00:00",
   "total_budget": 8000,
   "bike": {
     "name": "Liv Devote 2 (2024)",
@@ -86,7 +86,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-12-10T22:07:16+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -110,7 +110,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-12-10T22:07:16+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -206,7 +206,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-12-10T22:07:16+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -278,7 +278,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-12-10T22:07:16+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -317,6 +317,30 @@
       }
     },
     {
+      "uid": "cyklobazar:q4qKRzgb0Mwy",
+      "site": "cyklobazar",
+      "title": "Kompletní sada Shimano 105 2x12 - nová",
+      "url": "https://www.cyklobazar.cz/inzerat/q4qKRzgb0Mwy/kompletni-sada-shimano-105-2x12-nova",
+      "price": 8990,
+      "category_key": "cela_sada",
+      "category_label": "Celá sada",
+      "category_max_price": 8000,
+      "first_seen": "2026-12-11T23:00:50+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
+      "specs": {
+        "speeds": 12,
+        "front": 2,
+        "brake": null,
+        "part": null,
+        "model": null,
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
       "uid": "bazos:225054114",
       "site": "bazos",
       "title": "Sada Shimano 105",
@@ -326,7 +350,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -350,7 +374,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-11-30T18:38:04+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -389,6 +413,54 @@
       }
     },
     {
+      "uid": "bazos:227624990",
+      "site": "bazos",
+      "title": "Shimano GRX RX600 sada 1x12",
+      "url": "https://sport.bazos.cz/inzerat/227624990/shimano-grx-rx600-sada-1x12.php",
+      "price": 12000,
+      "category_key": "cela_sada",
+      "category_label": "Celá sada",
+      "category_max_price": 8000,
+      "first_seen": "2026-12-11T23:00:50+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
+      "specs": {
+        "speeds": null,
+        "front": 1,
+        "brake": null,
+        "part": null,
+        "model": "rx600",
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
+      "uid": "cyklobazar:WYW2Q13BNMlx",
+      "site": "cyklobazar",
+      "title": "Shimano GRX RX600 sada 1x12",
+      "url": "https://www.cyklobazar.cz/inzerat/WYW2Q13BNMlx/shimano-grx-rx600-sada-1x12",
+      "price": 12000,
+      "category_key": "cela_sada",
+      "category_label": "Celá sada",
+      "category_max_price": 8000,
+      "first_seen": "2026-12-11T23:00:50+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
+      "specs": {
+        "speeds": null,
+        "front": 1,
+        "brake": null,
+        "part": null,
+        "model": "rx600",
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
       "uid": "bazos:226835949",
       "site": "bazos",
       "title": "Elektronická sada grx 2x11 di2 815 groupset s kotouč brzdami",
@@ -398,7 +470,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-11-23T17:36:31+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -422,13 +494,61 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-12-04T08:55:22+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 12,
         "front": null,
         "brake": null,
         "part": null,
         "model": "r7100",
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
+      "uid": "bazos:227624962",
+      "site": "bazos",
+      "title": "Shimano GRX RX600 2x12 sada 170 mm",
+      "url": "https://sport.bazos.cz/inzerat/227624962/shimano-grx-rx600-2x12-sada-170-mm.php",
+      "price": 14000,
+      "category_key": "cela_sada",
+      "category_label": "Celá sada",
+      "category_max_price": 8000,
+      "first_seen": "2026-12-11T23:00:50+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
+      "specs": {
+        "speeds": null,
+        "front": 2,
+        "brake": null,
+        "part": null,
+        "model": "rx600",
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
+      "uid": "cyklobazar:2KbRN0PXWQJ4",
+      "site": "cyklobazar",
+      "title": "Shimano GRX RX600 2x12 sada 170 mm",
+      "url": "https://www.cyklobazar.cz/inzerat/2KbRN0PXWQJ4/shimano-grx-rx600-2x12-sada-170-mm",
+      "price": 14000,
+      "category_key": "cela_sada",
+      "category_label": "Celá sada",
+      "category_max_price": 8000,
+      "first_seen": "2026-12-11T23:00:50+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
+      "specs": {
+        "speeds": null,
+        "front": 2,
+        "brake": null,
+        "part": null,
+        "model": "rx600",
         "electronic": null,
         "cog_min": null,
         "cog_max": null,
@@ -446,7 +566,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-12-04T08:55:22+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 12,
         "front": 1,
@@ -470,7 +590,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-12-04T19:40:09+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -485,22 +605,46 @@
       }
     },
     {
-      "uid": "cyklobazar:3qPG7kyGEqMYE",
-      "site": "cyklobazar",
-      "title": "Canyon Endurace WMN AL 7.0, vel. XS, komplet Shimano 105, málo najeto",
-      "url": "https://www.cyklobazar.cz/inzerat/3qPG7kyGEqMYE/canyon-endurace-wmn-al-7-0-vel-xs-komplet-shimano-105-malo-najeto",
-      "price": 18900,
+      "uid": "bazos:227624939",
+      "site": "bazos",
+      "title": "Shimano GRX RX820 2x12 sada 172,5 mm",
+      "url": "https://sport.bazos.cz/inzerat/227624939/shimano-grx-rx820-2x12-sada-1725-mm.php",
+      "price": 18000,
       "category_key": "cela_sada",
       "category_label": "Celá sada",
       "category_max_price": 8000,
-      "first_seen": "2026-11-21T21:30:44+00:00",
-      "last_seen": "2026-11-27T02:43:24+00:00",
+      "first_seen": "2026-12-11T23:00:50+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
-        "speeds": null,
-        "front": null,
+        "speeds": 12,
+        "front": 2,
         "brake": null,
         "part": null,
-        "model": null,
+        "model": "rx820",
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
+      "uid": "cyklobazar:Nr0vynjGYwlQ",
+      "site": "cyklobazar",
+      "title": "Shimano GRX RX820 2x12 sada 172,5 mm",
+      "url": "https://www.cyklobazar.cz/inzerat/Nr0vynjGYwlQ/shimano-grx-rx820-2x12-sada-172-5-mm",
+      "price": 18000,
+      "category_key": "cela_sada",
+      "category_label": "Celá sada",
+      "category_max_price": 8000,
+      "first_seen": "2026-12-11T23:00:50+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
+      "specs": {
+        "speeds": 12,
+        "front": 2,
+        "brake": null,
+        "part": null,
+        "model": "rx820",
         "electronic": null,
         "cog_min": null,
         "cog_max": null,
@@ -518,7 +662,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-11-21T14:23:26+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 12,
         "front": null,
@@ -542,37 +686,13 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-12-09T20:21:28+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 12,
         "front": 2,
         "brake": null,
         "part": null,
         "model": "r7100",
-        "electronic": true,
-        "cog_min": null,
-        "cog_max": null,
-        "chainring_big": null,
-        "chainring_small": null
-      }
-    },
-    {
-      "uid": "bazos:226752354",
-      "site": "bazos",
-      "title": "Silniční sada Shimano 105 Di2 2x12",
-      "url": "https://sport.bazos.cz/inzerat/226752354/silnicni-sada-shimano-105-di2-2x12.php",
-      "price": 22000,
-      "category_key": "cela_sada",
-      "category_label": "Celá sada",
-      "category_max_price": 8000,
-      "first_seen": "2026-11-21T21:30:44+00:00",
-      "last_seen": "2026-11-27T02:43:24+00:00",
-      "specs": {
-        "speeds": 12,
-        "front": 2,
-        "brake": null,
-        "part": null,
-        "model": null,
         "electronic": true,
         "cog_min": null,
         "cog_max": null,
@@ -590,7 +710,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-10-23T21:56:33+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -653,6 +773,30 @@
       }
     },
     {
+      "uid": "bazos:227598635",
+      "site": "bazos",
+      "title": "Gravel Bergamont Grandurance Expert – karbon, GRX",
+      "url": "https://sport.bazos.cz/inzerat/227598635/gravel-bergamont-grandurance-expert-karbon-grx.php",
+      "price": 32000,
+      "category_key": "cela_sada",
+      "category_label": "Celá sada",
+      "category_max_price": 8000,
+      "first_seen": "2026-12-11T23:00:50+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
+      "specs": {
+        "speeds": null,
+        "front": null,
+        "brake": null,
+        "part": null,
+        "model": null,
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
       "uid": "bazos:226235721",
       "site": "bazos",
       "title": "MRX Gravel Carbon - sada Shimano GRX nové",
@@ -662,7 +806,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-11-10T14:30:17+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -710,7 +854,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-10-22T09:56:53+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -758,7 +902,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-12-09T20:21:28+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -782,7 +926,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -806,7 +950,7 @@
       "category_label": "Celá sada",
       "category_max_price": 8000,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -814,30 +958,6 @@
         "part": null,
         "model": "rx810",
         "electronic": null,
-        "cog_min": null,
-        "cog_max": null,
-        "chainring_big": null,
-        "chainring_small": null
-      }
-    },
-    {
-      "uid": "bazos:224375162",
-      "site": "bazos",
-      "title": "Trek Domane SL 6 Gen 4, vel. 58 (105 Di2)",
-      "url": "https://sport.bazos.cz/inzerat/224375162/trek-domane-sl-6-gen-4-vel-58-mimoradna-nabidka.php",
-      "price": 59990,
-      "category_key": "cela_sada",
-      "category_label": "Celá sada",
-      "category_max_price": 8000,
-      "first_seen": "2026-11-11T13:44:46+00:00",
-      "last_seen": "2026-11-27T16:19:43+00:00",
-      "specs": {
-        "speeds": null,
-        "front": null,
-        "brake": null,
-        "part": null,
-        "model": null,
-        "electronic": true,
         "cog_min": null,
         "cog_max": null,
         "chainring_big": null,
@@ -950,7 +1070,7 @@
       "category_label": "Kazeta",
       "category_max_price": 800,
       "first_seen": "2026-11-05T14:19:58+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": null,
@@ -974,7 +1094,7 @@
       "category_label": "Kazeta",
       "category_max_price": 800,
       "first_seen": "2026-12-09T20:21:28+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -1133,6 +1253,78 @@
       }
     },
     {
+      "uid": "bazos:227632278",
+      "site": "bazos",
+      "title": "Kliky Shimano 105 R7000",
+      "url": "https://sport.bazos.cz/inzerat/227632278/kliky-shimano-105-r7000.php",
+      "price": 1200,
+      "category_key": "kliky",
+      "category_label": "Kliky",
+      "category_max_price": 2200,
+      "first_seen": "2026-12-11T23:00:50+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
+      "specs": {
+        "speeds": 11,
+        "front": null,
+        "brake": null,
+        "part": "crank",
+        "model": "r7000",
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
+      "uid": "bazos:227626815",
+      "site": "bazos",
+      "title": "Shimano GRX kliky 1x FC-RX600 172,5 mm",
+      "url": "https://sport.bazos.cz/inzerat/227626815/shimano-grx-kliky-1x-fc-rx600-1725-mm.php",
+      "price": 1200,
+      "category_key": "kliky",
+      "category_label": "Kliky",
+      "category_max_price": 2200,
+      "first_seen": "2026-12-11T23:00:50+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
+      "specs": {
+        "speeds": 11,
+        "front": 1,
+        "brake": null,
+        "part": "crank",
+        "model": "rx600",
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
+      "uid": "bazos:227626802",
+      "site": "bazos",
+      "title": "Shimano GRX kliky 1x FC-RX600 170 mm",
+      "url": "https://sport.bazos.cz/inzerat/227626802/shimano-grx-kliky-1x-fc-rx600-170-mm.php",
+      "price": 1200,
+      "category_key": "kliky",
+      "category_label": "Kliky",
+      "category_max_price": 2200,
+      "first_seen": "2026-12-11T23:00:50+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
+      "specs": {
+        "speeds": 11,
+        "front": 1,
+        "brake": null,
+        "part": "crank",
+        "model": "rx600",
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
       "uid": "cyklobazar:EBPeD8geEBxdY",
       "site": "cyklobazar",
       "title": "Nové kliky Shimano GRX 600 1x",
@@ -1142,7 +1334,7 @@
       "category_label": "Kliky",
       "category_max_price": 2200,
       "first_seen": "2026-10-21T09:55:24+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": 1,
@@ -1166,7 +1358,7 @@
       "category_label": "Kliky",
       "category_max_price": 2200,
       "first_seen": "2026-10-19T20:27:59+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": null,
@@ -1262,7 +1454,7 @@
       "category_label": "Kliky",
       "category_max_price": 2200,
       "first_seen": "2026-11-23T17:36:31+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": 1,
@@ -1310,7 +1502,7 @@
       "category_label": "Kliky",
       "category_max_price": 2200,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 12,
         "front": 1,
@@ -1334,7 +1526,7 @@
       "category_label": "Kliky",
       "category_max_price": 2200,
       "first_seen": "2026-12-08T22:17:20+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": null,
@@ -1358,13 +1550,37 @@
       "category_label": "Kliky",
       "category_max_price": 2200,
       "first_seen": "2026-10-27T19:56:23+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": 1,
         "brake": null,
         "part": "crank",
         "model": "rx600",
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
+      "uid": "bazos:227624963",
+      "site": "bazos",
+      "title": "Author Aura XR4 2024 – gravel 56 cm, Tiagra/GRX, Pirelli",
+      "url": "https://sport.bazos.cz/inzerat/227624963/author-aura-xr4-2024-gravel-56-cm-tiagragrx-pirelli.php",
+      "price": 13990,
+      "category_key": "kliky",
+      "category_label": "Kliky",
+      "category_max_price": 2200,
+      "first_seen": "2026-12-11T23:00:50+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
+      "specs": {
+        "speeds": null,
+        "front": null,
+        "brake": null,
+        "part": null,
+        "model": null,
         "electronic": null,
         "cog_min": null,
         "cog_max": null,
@@ -1406,7 +1622,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-11-27T16:19:43+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -1454,7 +1670,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-10-27T10:17:37+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 9,
         "front": 2,
@@ -1502,7 +1718,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-12-02T08:35:39+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -1550,7 +1766,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-11-25T03:26:31+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 12,
         "front": null,
@@ -1574,7 +1790,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-11-29T22:33:41+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -1598,7 +1814,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-12-06T15:23:20+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": null,
@@ -1630,6 +1846,30 @@
         "part": null,
         "model": "r7000",
         "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
+      "uid": "cyklobazar:A4qj8YLPWywn",
+      "site": "cyklobazar",
+      "title": "Shimano GRX RX825 Di2 přední páka s třmenem",
+      "url": "https://www.cyklobazar.cz/inzerat/A4qj8YLPWywn/shimano-grx-rx825-di2-predni-paka-s-trmenem",
+      "price": 5000,
+      "category_key": "paky_brzdy",
+      "category_label": "Páky / Brzdy",
+      "category_max_price": 4500,
+      "first_seen": "2026-12-11T23:00:50+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
+      "specs": {
+        "speeds": 12,
+        "front": null,
+        "brake": null,
+        "part": null,
+        "model": "rx825",
+        "electronic": true,
         "cog_min": null,
         "cog_max": null,
         "chainring_big": null,
@@ -1670,7 +1910,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-11-09T15:29:34+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 12,
         "front": 1,
@@ -1694,7 +1934,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-11-16T15:06:03+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": null,
@@ -1718,7 +1958,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-11-16T15:06:03+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -1742,7 +1982,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-10-23T09:49:20+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -1766,7 +2006,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-11-04T21:46:07+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -1790,7 +2030,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-10-26T10:51:33+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -1862,7 +2102,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -1886,7 +2126,7 @@
       "category_label": "Páky / Brzdy",
       "category_max_price": 4500,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -1910,7 +2150,7 @@
       "category_label": "Přehazovačka",
       "category_max_price": 1500,
       "first_seen": "2026-12-04T19:40:09+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
@@ -1973,6 +2213,30 @@
       }
     },
     {
+      "uid": "bazos:227625652",
+      "site": "bazos",
+      "title": "Shimano GRX přehazovačka 2x RD-RX820",
+      "url": "https://sport.bazos.cz/inzerat/227625652/shimano-grx-prehazovacka-2x-rd-rx820.php",
+      "price": 1500,
+      "category_key": "prehazovacka",
+      "category_label": "Přehazovačka",
+      "category_max_price": 1500,
+      "first_seen": "2026-12-11T23:00:50+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
+      "specs": {
+        "speeds": 12,
+        "front": 2,
+        "brake": null,
+        "part": "rear-derailleur",
+        "model": "rx820",
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
       "uid": "bazos:226183903",
       "site": "bazos",
       "title": "Přehazovačka Shimano GRX , RD-RX822, Shadow plus - pro 1x12s",
@@ -1982,7 +2246,7 @@
       "category_label": "Přehazovačka",
       "category_max_price": 1500,
       "first_seen": "2026-11-09T15:29:34+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 12,
         "front": 1,
@@ -2030,7 +2294,7 @@
       "category_label": "Přehazovačka",
       "category_max_price": 1500,
       "first_seen": "2026-10-19T11:54:10+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 10,
         "front": 2,
@@ -2058,30 +2322,6 @@
       "specs": {
         "speeds": null,
         "front": null,
-        "brake": null,
-        "part": null,
-        "model": null,
-        "electronic": null,
-        "cog_min": null,
-        "cog_max": null,
-        "chainring_big": null,
-        "chainring_small": null
-      }
-    },
-    {
-      "uid": "bazos:226874796",
-      "site": "bazos",
-      "title": "Specialized Tarmac SL4 Sport Carbon – Shimano 105 2×11 – vel",
-      "url": "https://sport.bazos.cz/inzerat/226874796/specialized-tarmac-sl4-sport-carbon-shimano-105-211-vel.php",
-      "price": 18900,
-      "category_key": "prehazovacka",
-      "category_label": "Přehazovačka",
-      "category_max_price": 1500,
-      "first_seen": "2026-11-24T17:08:55+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
-      "specs": {
-        "speeds": 11,
-        "front": 2,
         "brake": null,
         "part": null,
         "model": null,
@@ -2126,7 +2366,7 @@
       "category_label": "Přehazovačka",
       "category_max_price": 1500,
       "first_seen": "2026-11-19T15:25:30+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 12,
         "front": 2,
@@ -2150,7 +2390,7 @@
       "category_label": "Přehazovačka",
       "category_max_price": 1500,
       "first_seen": "2026-12-09T20:21:28+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": 1,
@@ -2174,7 +2414,7 @@
       "category_label": "Přehazovačka",
       "category_max_price": 1500,
       "first_seen": "2026-11-30T18:38:04+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 11,
         "front": 2,
@@ -2198,7 +2438,7 @@
       "category_label": "Přehazovačka",
       "category_max_price": 1500,
       "first_seen": "2026-10-22T09:56:53+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 12,
         "front": 2,
@@ -2270,7 +2510,7 @@
       "category_label": "Přehazovačka",
       "category_max_price": 1500,
       "first_seen": "2026-12-07T18:43:04+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": 12,
         "front": null,
@@ -2301,6 +2541,30 @@
         "brake": null,
         "part": "front-derailleur",
         "model": "r7100",
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
+      "uid": "bazos:227627046",
+      "site": "bazos",
+      "title": "Shimano GRX přesmykač FD-RX820",
+      "url": "https://sport.bazos.cz/inzerat/227627046/shimano-grx-presmykac-fd-rx820.php",
+      "price": 500,
+      "category_key": "presmykac",
+      "category_label": "Přesmykač",
+      "category_max_price": 700,
+      "first_seen": "2026-12-11T23:00:50+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
+      "specs": {
+        "speeds": 12,
+        "front": null,
+        "brake": null,
+        "part": "front-derailleur",
+        "model": "rx820",
         "electronic": null,
         "cog_min": null,
         "cog_max": null,
@@ -2357,6 +2621,30 @@
       }
     },
     {
+      "uid": "bazos:226874796",
+      "site": "bazos",
+      "title": "Specialized Tarmac SL4 Sport Carbon – Shimano 105 2×11 – vel",
+      "url": "https://sport.bazos.cz/inzerat/226874796/specialized-tarmac-sl4-sport-carbon-shimano-105-211-vel.php",
+      "price": 18900,
+      "category_key": "presmykac",
+      "category_label": "Přesmykač",
+      "category_max_price": 700,
+      "first_seen": "2026-11-24T17:08:55+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
+      "specs": {
+        "speeds": 11,
+        "front": 2,
+        "brake": null,
+        "part": null,
+        "model": null,
+        "electronic": null,
+        "cog_min": null,
+        "cog_max": null,
+        "chainring_big": null,
+        "chainring_small": null
+      }
+    },
+    {
       "uid": "bazos:224495706",
       "site": "bazos",
       "title": "Cannondale Topstone 3 Carbon GRX 2x11 vel. 51 (165-175cm)",
@@ -2390,7 +2678,7 @@
       "category_label": "Přesmykač",
       "category_max_price": 700,
       "first_seen": "2026-11-23T17:36:31+00:00",
-      "last_seen": "2026-12-10T22:07:16+00:00",
+      "last_seen": "2026-12-11T23:00:50+00:00",
       "specs": {
         "speeds": null,
         "front": null,
